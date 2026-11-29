@@ -34,6 +34,7 @@
   .join{ background:var(--soft); border-radius:6px; padding:20px 22px; }
   .join .btn, .card .btn{ display:inline-block; padding:11px 22px; font-weight:700; color:#fff; background:var(--mag); border-radius:6px; text-decoration:none; }
   .join .fine{ margin-top:12px; font-size:.9rem; color:var(--grey); }
+  .news + .news{ margin-top:18px; }
   .news{ border:1px solid var(--line); border-radius:6px; padding:20px 22px; }
   .news h3{ font-size:1.35rem; line-height:1.2; }
   .news .meta{ margin-top:6px; font-size:.9rem; color:var(--grey); font-weight:700; }
